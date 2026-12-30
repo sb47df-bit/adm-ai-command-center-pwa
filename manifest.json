@@ -1,0 +1,41 @@
+{
+  "name": "ADM AI Command Center",
+  "short_name": "ADM Command",
+  "description": "مركز قيادة ADM بالذكاء الاصطناعي — نسخة تأسيسية أولية (هوية بصرية مؤقتة) قيد المراجعة واختبارات القبول وفق القرار D-016 وأمر التنفيذ T-002.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#121a29",
+  "theme_color": "#121a29",
+  "categories": ["productivity", "business"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
